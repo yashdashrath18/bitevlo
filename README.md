@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="bitevlo banner" width="100%">
+</p>
+
 # Bitevlo
 
 **A manual clutch driving game built around the bite point.**
